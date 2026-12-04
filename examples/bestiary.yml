@@ -1,0 +1,102 @@
+title: Duck Bestiary
+ducks:
+  northern_pintail:
+    common_name: Northern pintail
+    scientific_name: Anas acuta
+    family: Anatidae
+    conservation_status: Least Concern
+    geography:
+      breeding_range: Northern Europe, Asia, and North America
+      winter_range: Southern Europe, Africa, South Asia, and Central America
+      habitat: Shallow wetlands, marshes, wet grasslands, and tundra pools
+    diet:
+      feeding_style: Dabbling duck that often tips forward in shallow water
+      foods:
+        - Seeds and grains
+        - Aquatic plants
+        - Aquatic invertebrates
+    facts:
+      - The male has a long, slender tail that gives the species its name.
+      - It is one of the most widely distributed duck species in the world.
+
+  wood_duck:
+    common_name: Wood duck
+    scientific_name: Aix sponsa
+    family: Anatidae
+    conservation_status: Least Concern
+    geography:
+      breeding_range: Eastern North America and the Pacific coast of North America
+      winter_range: Southern parts of its breeding range and Mexico
+      habitat: wooded swamps, forest ponds, slow rivers, and beaver wetlands
+    diet:
+      feeding_style: Forages on the water, along shorelines, and on the forest floor
+      foods:
+        - Acorns and other nuts
+        - Seeds and fruits
+        - Aquatic invertebrates
+        - Small fish and amphibians
+    facts:
+      - It commonly nests in tree cavities, sometimes using old woodpecker holes.
+      - Ducklings can leap from a nest cavity soon after hatching.
+
+  common_eider:
+    common_name: Common eider
+    scientific_name: Somateria mollissima
+    family: Anatidae
+    conservation_status: Near Threatened
+    geography:
+      breeding_range: Arctic and subarctic coasts of the Northern Hemisphere
+      winter_range: Ice-free northern and temperate coasts
+      habitat: Rocky islands, coastal tundra, estuaries, and shallow marine water
+    diet:
+      feeding_style: Strong diver that searches the seabed for prey
+      foods:
+        - Mussels and other shellfish
+        - Crabs and other crustaceans
+        - Sea urchins and other marine invertebrates
+    facts:
+      - Females line their nests with soft down feathers.
+      - Its dense plumage and body fat help it survive cold marine environments.
+
+  mandarin_duck:
+    common_name: Mandarin duck
+    scientific_name: Aix galericulata
+    family: Anatidae
+    conservation_status: Least Concern
+    geography:
+      breeding_range: Eastern Russia, China, Japan, and the Korean Peninsula
+      introduced_range: Established populations in parts of the United Kingdom and Western Europe
+      habitat: Forested lakes, quiet rivers, wooded marshes, and ponds
+    diet:
+      feeding_style: Feeds in water and on land, especially near wooded shorelines
+      foods:
+        - Seeds and acorns
+        - Aquatic plants
+        - Insects and other invertebrates
+        - Small fish and amphibians
+    facts:
+      - The male has ornate plumage and distinctive orange sail-like feathers.
+      - It often nests in tree cavities close to water.
+
+  blue_winged_teal:
+    common_name: Blue-winged teal
+    scientific_name: Spatula discors
+    family: Anatidae
+    conservation_status: Least Concern
+    geography:
+      breeding_range: Canada and the northern and central United States
+      winter_range: Southern United States, the Caribbean, and Central and South America
+      habitat: Shallow freshwater marshes, prairie potholes, and flooded grasslands
+    diet:
+      feeding_style: Dabbling duck that filters food from shallow water and mud
+      foods:
+        - Seeds of aquatic plants
+        - Grasses and sedges
+        - Insects and other aquatic invertebrates
+    facts:
+      - The male has a slate-blue head with a white crescent in front of the eye.
+      - It is one of the smallest dabbling ducks in North America.
+
+metadata:
+  source_note: Species summaries are general natural-history notes, not a field guide.
+  last_reviewed: 2026-12-04
